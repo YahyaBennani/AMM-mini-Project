@@ -1,0 +1,4 @@
+pillow
+moviepy
+requests
+flask
